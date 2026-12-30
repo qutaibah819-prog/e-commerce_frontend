@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer components {
+  .bg-primary {
+    @apply bg-[#796DFF];
+  }
+  .text-primary {
+    @apply text-[#796DFF];
+  }
+  .title {
+    @apply text-black font-bold text-2xl;
+  }
+}
